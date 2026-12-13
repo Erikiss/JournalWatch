@@ -1,42 +1,29 @@
-# JournalWatch – AI- & Computing-Report 2026-12-12
+# JournalWatch – AI- & Computing-Report 2026-12-13
 
-Neue AI-/Computing-Publikationen seit 2026-12-10: **13**
+Neue AI-/Computing-Publikationen seit 2026-12-11: **6**
 
 ## Nature Portfolio (nature.com)
 
-### Nature Communications (1)
+### Nature Communications (2)
 
-- **[GigaHeart: a cardiac-specific CT foundation model for heart sizing](https://doi.org/10.1038/s41467-026-79583-6)**
-  Hanwen Xu, Addie Woicik, Sanaz Asadian, et al. · 2026-12-12
+- **[MuScaRi: Multi-scale species richness estimation with deep learning](https://doi.org/10.1038/s41467-026-79853-3)**
+  Victor Boussange, Bert Wuyts, Philipp Brun, et al. · 2026-12-13
+  > Abstract Species richness, the number of distinct species within a given area, is a fundamental indicator of ecosystem health, yet it remains difficult to assess. Biodiversity surveys typically sample areas far smaller than those relevant to ecosystem processes and biodiversity conservation, requiring upscaling methods. However, these methods fail to deliver reliable estimates in data-sparse …
+- **[Light-modulated self-oscillators enable enhancement in frequency and energy efficiency for soft robotic actuation](https://doi.org/10.1038/s41467-026-80127-1)**
+  Jianfeng Yang, Fan Liu, Wan Shou, et al. · 2026-12-13
+  > Abstract Light-driven elastomer muscles offer advantages for soft robotics, including large deformability, untethered control, multiple degrees of freedom, and miniaturization. However, their operational bandwidth - dictated by the frequency of light-triggered deformation - is generally limited by intrinsic material processes such as phase transition, thermal conduction, or mass transport. Here, …
 
-### Scientific Reports (12)
+### Scientific Reports (4)
 
-- **[GAN and reinforcement learning for intangible cultural heritage brand innovation](https://doi.org/10.1038/s41598-026-84057-2)**
-  Xue Xue, Yingbo Cui, Yanggi Kim · 2026-12-12
-- **[Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport](https://doi.org/10.1038/s41598-026-76130-7)**
-  Sertaç Yaman, Mehmet Latif Levent, Ahmet Hamzaoğlu, et al. · 2026-12-12
-  > Abstract Reliable extraction and physical interpretation of temperature-dependent electrical parameters are essential for understanding the charge transport mechanisms of Schottky barrier diodes. However, the manual selection of the optimum linear fitting regions from current-voltage ( I - V ) characteristics is often subjective and may affect the extracted electrical parameters and their …
-- **[Fuzzy radial basis emotional neural networks for identification and control](https://doi.org/10.1038/s41598-026-84407-0)**
-  Arshia Arsalani, Fahimeh Baghbani · 2026-12-12
-- **[Recurrent neural network-based efficient maximum power point tracking for photovoltaic systems under dynamic operating conditions](https://doi.org/10.1038/s41598-026-83452-z)**
-  Gowtham Raj J, Karuppasamypandiyan M, Lavanya M, et al. · 2026-12-12
-- **[Integrated LC–MS chemometrics and in silico prioritization identify cytotoxic metabolite candidates from Red Sea brown algae](https://doi.org/10.1038/s41598-026-77589-0)**
-  Hamada A. A. Noreldeen · 2026-12-12
-  > Abstract Hepatocellular carcinoma (HCC) remains a leading cause of global cancer-related mortality, driving the demand for polypharmacological therapeutic leads. Marine macroalgae serve as prolific sources of structurally diverse bioactive secondary metabolites with broad-spectrum anticancer properties. In this study, methanolic extracts of three brown macroalgae ( Dictyota dichotoma , Sargassum …
-- **[Deep learning segmentation of the mandibular condyle trained on unilateral temporomandibular joint CBCT: morphological assessment and transfer to bilateral scans](https://doi.org/10.1038/s41598-026-84148-0)**
-  Duong Phuong Thuy Nguyen, Nghiem Vo, Khoa Dang Nguyen, et al. · 2026-12-12
-- **[Comparative evaluation of advanced machine learning tools for thermodynamic optimization and electromagnetic performance of nanocrystalline soft magnetic alloys](https://doi.org/10.1038/s41598-026-77390-z)**
-  Mostafa Al-Gabalawy · 2026-12-12
-  > Abstract Bridging atomic-scale quantum mechanics with macroscopic electromagnetic design is required for the optimization of soft magnetic alloys used in high-performance electrical machines. In this study, a comprehensive, multi-scale computational framework is introduced, in which a comparative suite of advanced machine learning tools—including L-BFGS DQN, Adaptive Quasi-Newton (AdaQN), …
-- **[A machine learning and explainable AI framework for long distance travel mode choice: evidence from Bangladesh](https://doi.org/10.1038/s41598-026-56550-1)**
-  Mahbub Hassan, Turjoy Das Turjo, Md Kamrul Islam, et al. · 2026-12-12
-- **[Evaluating the household emission reduction effect of green e-commerce-related pilot policies based on double machine learning](https://doi.org/10.1038/s41598-026-84098-7)**
-  Tianyu Li, Yugang Guo, Meihang Guo · 2026-12-12
-- **[Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases](https://doi.org/10.1038/s41598-026-83998-y)**
-  Thien-Hoang Ho, Ngoc-Hue Le Thi · 2026-12-12
-  > Abstract Thermophilic enzymes generally carry more charged residues than mesophilic homologues, but which positions drive thermal adaptation remains unclear. We studied glycoside hydrolase family 5 (GH5), a TIM-barrel cellulase family. Using ESM2 embeddings on 757 domain-verified sequences, we predicted optimal growth temperature under homology-aware cross-validation, consistent with experimental …
-- **[Thermal performance prediction of evacuated tube solar air heater with inserted baffles using various machine learning models](https://doi.org/10.1038/s41598-026-84448-5)**
-  A. Veerakumar, C. Ramkumar, T. Karthickmunisamy, et al. · 2026-12-12
-- **[Efficient NLoS wireless channel automatic modulation classification based on gammatone cepstral coefficients](https://doi.org/10.1038/s41598-026-72018-8)**
-  Mohamed A. El-shazly, Fathi E. Abd El-Samie, Abd-El-Hadi A. Ammar · 2026-12-12
-  > Abstract Automatic modulation recognition(AMR) and classification is considered one of the main concerns of recent research in the field of wireless communications. It is found to have many applications in civilian and military areas. With AMR and classification, there is no need for information about modulation and its order. So, this information saving allows higher bandwidth in civilian and …
+- **[Quantitative inversion of mineral content in complex shale reservoirs driven by interpretable deep learning: a case study of the Mahu depression](https://doi.org/10.1038/s41598-026-83717-7)**
+  Cheng Feng, Tan Chen, Yiwei Fan, et al. · 2026-12-13
+  > Abstract Fine quantification of mineral composition in complex shale reservoirs is a fundamental prerequisite for unraveling the enrichment mechanisms of unconventional hydrocarbons and optimizing hydraulic fracturing operations. However, diverse mineral assemblages and rapid vertical lithological changes complicate quantitative mineral interpretation from conventional well logs. Logging …
+- **[Associations of ChatGPT-assisted writing instruction with english writing performance, motivation, and anxiety among Chinese vocational college students: a nonequivalent control group study](https://doi.org/10.1038/s41598-026-82313-z)**
+  Ting Yan, Xiaoyan Bao · 2026-12-13
+  > Abstract Empirical research on generative AI in vocational language education remains scarce. Adopting a nonequivalent control group design, this study examined how a 10-week ChatGPT-assisted writing program relates to English writing performance, motivation, and anxiety among 80 Chinese vocational college EFL learners across two intact classes ( n = 40 each) over pre-test, post-test, and …
+- **[Adaptive entropy-driven cryptographic key generation using metaheuristic optimization for lightweight IoT security: a simulation-based framework](https://doi.org/10.1038/s41598-026-83829-0)**
+  Hassan Mohammed Amen Wasfi, Hasan J. Alyamani · 2026-12-13
+  > Abstract The increasing deployment of resource-constrained Internet of Things (IoT) and Wireless Sensor Network (WSN) devices creates a need for key generation mechanisms that avoid public-key operations and do not rely on pre-shared or persistently stored secrets. This paper proposes a storage-free, entropy-driven key generation framework that integrates Binary Grey Wolf Optimizer (Binary …
+- **[Development and multicenter validation of a vision foundation model for laryngeal lesion triage](https://doi.org/10.1038/s41598-026-83085-2)**
+  Junyi Wang, Tianjian Zhang, Xing Huang, et al. · 2026-12-13
+  > Abstract Early identification of high-risk laryngeal lesions is clinically important, but their laryngoscopic appearances can overlap with benign abnormalities, complicating decisions regarding biopsy or close surveillance. We developed and externally validated an artificial intelligence (AI) model for high-risk lesion stratification using 5,319 laryngoscopic images, including 3,060 training, 642 …
