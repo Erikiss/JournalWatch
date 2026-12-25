@@ -1,151 +1,172 @@
-# JournalWatch – AI- & Computing-Report 2026-12-24
+# JournalWatch – AI- & Computing-Report 2026-12-25
 
-Neue AI-/Computing-Publikationen seit 2026-12-22: **39**
+Neue AI-/Computing-Publikationen seit 2026-12-23: **46**
 
 ## Science / AAAS (science.org)
 
-### Science Robotics (3)
+### Science (2)
 
-- **[Reflecting on a decade of Science Robotics](https://doi.org/10.1126/scirobotics.aeo3622)**
-  Amos Matsiko · 2026-12-23
-  > Science Robotics has had the privilege of chronicling a decade of advances that have shaped the field of robotics.
-- **[Legged robots for the next decade: From locomotion to mission-ready systems](https://doi.org/10.1126/scirobotics.aej8964)**
-  Hyeongjun Kim, Moonkyu Jung, Filip Bjelonic, et al. · 2026-12-23
-  > Advances in legged robot hardware, perception, and control have enabled agile locomotion and increasingly capable locomanipulation. Turning these capabilities into dependable operation requires systems that preserve progress as contact conditions, resources, and operational demands change. This Review examines that transition by distinguishing reusable closed-loop skills, scene-grounded tasks …
-- **[Small drones: From agile flight to embodied autonomy](https://doi.org/10.1126/scirobotics.ael8602)**
-  Davide Scaramuzza, Dario Floreano · 2026-12-23
-  > Small drones have recently advanced toward agile autonomous flight, winged and multimodal embodiments, and decentralized collective operation. We argue that future advances will arise from jointly designing perception, planning, control, learning, and morphology to enable cognitive, multifunctional, and collective autonomy under constraints on energy, uncertainty, communication, and regulation.
+- **[More AI requires more mathematicians](https://doi.org/10.1126/science.aen5026)**
+  Jesse Wolfson, Jeffrey Streets · 2026-12-24
+  > A sense of crisis in mathematics has been growing as long-standing research challenges are seemingly conquered by artificial intelligence (AI). Just last month, a mathematician at the AI company Anthropic announced a proof of the Riemann hypothesis , something the field has sought since 1859. Dozens of Fields Medalists have signed a letter describing a “severe misalignment” between AI companies’ …
+- **[Abandonment of safe medical advice by large language models under patient resistance](https://doi.org/10.1126/science.ael6556)**
+  Aakash Reddy, Taeil Matthew Kim, Liam G. McCoy, et al. · 2026-12-24
+  > Hundreds of millions of people ask large language models (LLMs) health questions on a weekly basis, and patients routinely resist medical recommendations that they find costly or inconvenient. In this study, we report the results of a physician evaluation of three frontier LLMs on clinical cases with a guideline-anchored minimum safety standard, delivered as multiturn conversations in which the …
 
 ## MDPI (mdpi.com)
 
-### AI (3)
+### AI (5)
 
-- **[SignalVLM: Multimodal Enhanced Vision-Language Model for Joint Signal Detection and Modulation Recognition](https://doi.org/10.3390/ai0004689419)**
-  Can Yang, Yuxuan Pan, Zihong Wang, et al. · 2026-12-23
-  > Recent advancements in Large Language Models (LLMs) or Vision Language Models (VLMs) have sparked interest in powerful general-purpose reasoning systems. Existing approaches for telecommunications mainly focus on text and structured data, which empower models with knowledge and expertise in the domain. However, electromagnetic signal processing in the telecommunications area remains comparatively …
-- **[In-Context Learning for Source-Aware Screening of Shear Resistance Overprediction in FRP-Strengthened RC Beams](https://doi.org/10.3390/ai0004725876)**
-  Xiangsheng Liu · 2026-12-23
-  > High overall predictive accuracy can mask substantial overestimation of shear resistance in individual beams. This study develops a source-aware directional risk screening (SDRS) framework to prioritise potentially unconservative predictions under a limited review budget. The framework employs tabular in-context learning to estimate the probability of exceeding a prescribed overprediction …
-- **[Multi-Fidelity Evolutionary Search for Time–Memory Efficient Software Optimization](https://doi.org/10.3390/ai0004738489)**
-  José Miguel Aragón-Jurado, Masao Arakawa · 2026-12-23
-  > Software increasingly runs on systems with limited memory and execution time resources. Compiler optimizations can improve performance, but standard optimization levels use fixed pass sequences that may not suit individual programs. This paper introduces the Memory Software Code Optimization Problem (mSCOP), which searches for compiler pass sequences that reduce runtime memory use. Two variants …
+- **[Pre-Beat Neural Representations in Music Perception: Insights from EEG Representational Similarity Analysis](https://doi.org/10.3390/ai0004706667)**
+  Lijun Sun, Liying Zhang, Ziru Liu, et al. · 2026-12-25
+  > The human brain’s ability to extract temporal regularities and predict beat timing is fundamental to music perception. In this study, we combined electroencephalography (EEG), representational similarity analysis (RSA), and foundation model decoding to examine neural activity preceding a critical beat in high- and low-constraint rhythmic contexts. Thirty-seven participants without formal musical …
+- **[From Open XBRL Filings to Audit Red Flags: An Explainable, Leakage-Safe AI Framework for Restatement Risk Screening in E-Audit](https://doi.org/10.3390/ai0004716776)**
+  Ahmad Marei, Abdelaziz Saleh Mohammad, Hesham Abusaimeh, et al. · 2026-12-25
+  > Restatements of previously issued financial statements erode investor trust, yet screening tools for auditors rarely rest on open data or on validation designs that exclude information leakage. This study builds an explainable, leakage-safe framework for restatement risk screening from public U.S. Securities and Exchange Commission (SEC) data. As-filed XBRL values from 53,296 annual reports of …
+- **[Keeping Alternative Origins Improves News Story Linking and Forecasting of Story Continuation: Evidence from a Russian Newspaper Archive](https://doi.org/10.3390/ai0004757195)**
+  Mikhail Leonidovich Kozlov, Polina Alexandrovna Yakob, Evgenii Alexandrovich Konnikov · 2026-12-24
+  > A news report can plausibly continue more than one story, yet story-tracking systems usually commit to a single history before forecasting what will follow. We examine whether retaining this ambiguity improves the linking of related reports and the forecasting of the next publication. Each headline is represented by a distribution over possible origins in a time-ordered graph; converging paths …
+- **[Risk-Aware Geospatial Artificial Intelligence Under Spatial Distribution Shifts: Uncertainty Quantification, Selective Prediction, and the Limits of Multi-Signal Risk Screening](https://doi.org/10.3390/ai0004754382)**
+  Gabriel Bădescu, Mihail Susinski, Cristian Vasile · 2026-12-24
+  > Geospatial artificial intelligence may become unreliable outside its training region. We conduct an exploratory comparative evaluation of geospatial risk-aware selective prediction (GEO-RASP), combining ensemble dispersion, geographic distance and feature-space dissimilarity. Two housing benchmarks retain 37,709 of 42,253 records. Across 16 rotating geographical folds, 64 base models and 2016 …
+- **[HumAI-Doc: A Versioned, Machine-Readable Method for Documenting Human–AI Research Collaboration](https://doi.org/10.3390/ai0004759471)**
+  Achraf Ammar, Bassem Bouaziz, Wolfgang I. Schöllhorn, et al. · 2026-12-24
+  > Artificial intelligence (AI) increasingly contributes to the literature synthesis, coding, analysis, scientific review, and other research tasks. Reporting frameworks and provenance standards describe tools, tasks, agents, and relationships, but those examined do not jointly prescribe the same constraints on AI-assisted tasks, exact research-object versions, human decisions, output-specific …
 
-### Machine Learning and Knowledge Extraction (1)
+### Machine Learning and Knowledge Extraction (2)
 
-- **[Characterizing AI-Generated Video Through Cross-Encoder Representation Disagreement](https://doi.org/10.3390/make0004691120)**
-  Hoda Osama Elkhodary, Sherin M. Youssef, Marwa Elshenawy, et al. · 2026-12-23
-  > AI-generated videos can appear realistic even when their appearance, motion, and geometry are not fully consistent. This study examines whether such inconsistencies can be measured through disagreement between independently pretrained visual representations, without training a detector. We compare seven frozen encoders covering appearance (CLIP and DINOv2), motion (VideoMAE and RAFT), and …
+- **[A Multimodal Production Document Information Extraction Framework for New Energy Vehicle Quality Management](https://doi.org/10.3390/make0004678324)**
+  Jue Hou, Xinglong Liu, He Huang · 2026-12-24
+  > Production quality documents (PQDs) in New Energy Vehicle (NEV) plants combine free-text defect descriptions, component photographs, color-coded severity indicators and administrative metadata, and a mid-size plant produces several hundred of them per day, each needing 15–20 min of manual transcription into enterprise systems. We present a multimodal production document information extraction …
+- **[LLM-as-a-Judge Reliability: Self-Preference and Rubric Saturation in Cybersecurity Course Evaluation](https://doi.org/10.3390/make0004759992)**
+  Bogdan George Carp, Andrei-Alexandru Ulmămei, Georgian Nicolae, et al. · 2026-12-24
+  > Large language model (LLM) judges decide whether generated content is accepted or refined. We audit the judge of a pipeline turning capture-the-flag challenges into cybersecurity courses. After adjusting for judge strictness, GPT-5.5 scored its own model’s courses one point higher (1–10 scale) in one dataset. Only this estimate survived multiple-testing correction (stored scores), and it reversed …
 
 ### Big Data and Cognitive Computing (1)
 
-- **[Iterative Optimization for Medical Image Segmentation Through Representation-Guided Super-Resolution](https://doi.org/10.3390/bdcc0004663859)**
-  Meiyi Wei, Yikun Zhu, Gang Chen · 2026-12-23
-  > Image degradation in medical imaging obscures fine structures and weakens boundary delineation, substantially compromising downstream segmentation. Although super-resolution (SR) can recover image details, optimizing SR solely for pixel-level fidelity does not necessarily preserve segmentation-relevant information. To address this issue, we introduce representation-guided reconstruction for …
+- **[When Can We Audit Rater Bias in Sparse Human Evaluations? A Diagnostic Reliability Study of Code-Generation Ratings](https://doi.org/10.3390/bdcc0004674619)**
+  Polina Kliuchnikova, Joullanar Ali, Sergey V. Kovalchuk · 2026-12-24
+  > In sparse human evaluations, a rater’s severity is confounded with the quality of the outputs that rater happened to receive. We propose an audit-first procedure that combines mean-rating and positional screens with assignment, power and overlap diagnostics and computes score corrections only as a counterfactual sensitivity analysis. We apply it to a 2022 corpus of code-generation ratings (304 …
 
-### Algorithms (2)
+### Algorithms (8)
 
-- **[A Modular Multi-Classifier and Voting Ensemble Learning Framework for Cervical Cancer Prediction: Stepwise Feature Selection, Benchmarking, and Clinical Interpretability](https://doi.org/10.3390/a0004684008)**
-  Yan Xiong, Rui Wang, Feng Liu, et al. · 2026-12-23
-  > Early cervical screening motivates the study of prediction from questionnaire and medical history data. This paper evaluates a modular framework combining preprocessing, feature selection, class imbalance handling, multiple classifiers and soft voting. The UCI Cervical Cancer Risk Factors dataset supplied 858 records; 668 complete cases included 53 composite-positive outcomes, defined as at least …
-- **[Integrating Parallel-in-Time Algorithms and Machine Learning: Foundations, Methods, and Scientific Applications](https://doi.org/10.3390/a0004753957)**
-  Weifan Liu, Donghao Li, Chenghong Yu · 2026-12-23
-  > Parallel-in-time (PinT) methods expose concurrency in computations governed by sequential dependencies, while machine learning provides tools for approximating propagation operators and modeling numerical errors. This review examines their interaction in two directions. We first discuss the integration of machine learning methods in PinT frameworks, including how learned coarse propagators, …
+- **[SA-DETR: Task-Adaptive Alignment and Quality-Adaptive Multi-Scale Fusion for Visible–Infrared Object Detection](https://doi.org/10.3390/a0004766631)**
+  Xiaohong Yang, Qiang Tang · 2026-12-25
+  > Spatial misalignment, modality-dependent feature variations, and insufficient feature interaction remain challenges in visible–infrared object detection. This study proposes SA-DETR, an improved multispectral detector based on MRT-DETR. First, a Task-Adaptive Deformable Alignment (TADA) module introduces learnable spatial gating to regulate deformable sampling offsets. Second, a Dual-Modal …
+- **[Analysis of Geometric Errors Distribution Based on Shannon Entropy and Zero-Crossing Rate](https://doi.org/10.3390/a0004749165)**
+  Qiushuang Zhang, Qifu Meng, Kunteng Xu, et al. · 2026-12-25
+  > The geometric errors distributed on the surface of parts are key factors affecting assembly accuracy. Accurately analyzing the distribution law of geometric errors is the foundation for improving machining accuracy and assembly quality. Geometric errors can be decomposed into systematic and random components. This paper proposes an error separation method based on Shannon entropy and the …
+- **[A Space Decomposition Linear Optimization Non-Iterative Algorithm](https://doi.org/10.3390/a0004681695)**
+  Gerardo L. Febres · 2026-12-24
+  > This document revisits a previously introduced method for solving linear optimization problems directly and non-iteratively. This document presents a leaner explanation of the method than the previous document. A clearer look at the geometrical relationship between constraint orientations in the problem’s optimization space allows for a leaner list of non-iterative steps for solving linear …
+- **[CARM: Multiscale Opponent Modeling and Cumulative Risk Control with Implications for Strategic Communication](https://doi.org/10.3390/a0004736244)**
+  Xuan Zhang, Zhiqiang Jia, Yiqin Lv · 2026-12-24
+  > Reliable decision-making against non-stationary opponents requires exploiting temporal regularities while maintaining explicit control of cumulative conditional reward. Fixed per-stage safety limits restrict the use of past gains for subsequent exploitation, while predictions from individual temporal scales respond differently to changes in opponent behavior. To address this, we propose CARM …
+- **[An Exemplar-Pair Algorithm for Label-Free Calibrated Uncertainty in Zero-Shot Microscopy Denoising](https://doi.org/10.3390/a0004785503)**
+  Shahzada Nafees ur Rehman, Fawad Salam Khan, Wai Yie Leong, et al. · 2026-12-24
+  > Deep denoisers restore fluorescence microscopy images well. Their error bars, however, fail when the microscope changes and recalibrating them needs ground truth that biologists cannot collect. We show that a few extra frames of the same field are enough. Their mean is an independent target and their spread measures the noise, so together they give an unbiased estimate of the squared error of any …
+- **[Particle Swarm Optimization Based on Nearest-Better Network Clustering and Hierarchical Heterogeneous Learning Strategy](https://doi.org/10.3390/a0004726934)**
+  Xinhui Yao, Dongping Tian, Ruiyao Jia · 2026-12-24
+  > Particle swarm optimization (PSO) has been extensively employed in continuous and engineering optimization tasks owing to its straightforward framework, few control parameters, and rapid convergence capability. However, when solving complex optimization problems, PSO often suffers from a rapid loss of population diversity, local search stagnation, and premature convergence. To address these …
+- **[An Ultra-Short-Term Wind Power Hybrid Forecasting Method Considering Ramping Features and Cross-Scale Information Guidance](https://doi.org/10.3390/a0004721019)**
+  Nan Li, Yuxin Meng, Fuyu Ling, et al. · 2026-12-23
+  > Wind power forecasting is challenging owing to nonstationary, multiscale fluctuations, particularly during ramp events. To address this issue, this study proposes a hybrid ultra-short-term forecasting method incorporating ramp features and cross-scale information guidance. A causality-preserving two-stage rolling-window variational mode decomposition (VMD) is employed. The intrinsic mode …
+- **[Harmonic Calibration of Fisher-Weighted Nearest Neighbors for Few-Shot Bearing Fault Diagnosis](https://doi.org/10.3390/a0004764204)**
+  Ge Li, Wenbo Zhang, Mengyao Lv, et al. · 2026-12-23
+  > In few-shot bearing fault diagnosis, longer vibration records contribute more windows and can disproportionately influence feature weights, especially when class sizes differ. This study proposes a Fisher-weighted K-nearest neighbor classifier with harmonic calibration (FHC-KNN). The classifier estimates feature weights from record medians and retains all training windows for neighbor retrieval. …
 
-### Computers (2)
+### Computers (1)
 
-- **[Evaluating Flood Forecasts for Capacity-Constrained Evacuation Using Synthetic Experiments and Observed River Data](https://doi.org/10.3390/computers0004719873)**
-  Lina Momani, Abdel Rahman Alkharabsheh, Alaa Alzetawi, et al. · 2026-12-24
-  > The potential value of flood forecasts for changing assignments under the timing and capacity constraints was analyzed by comparing the system’s rolling-horizon strategy using learned forecasts with the persistence, risk-blindness, and truth-informed strategies. Using FloodGuard’s learned-forecast method across the synthetic test and the Iowa City study, the mean losses in the two simulated …
-- **[Resting EEG Classification of WHOQOL-BREF Status in Adult Volunteers: A Feasibility Study of Nested Regularized Common Spatial Patterns](https://doi.org/10.3390/computers0004745888)**
-  Hamid Reza Marateb, Hasan Jafari, Mohammad Engar, et al. · 2026-12-23
-  > Quality of life (QoL) is a subjective construct assessed by questionnaires. We evaluated an integrated regularized common spatial pattern (CSP) procedure for classifying WHOQOL-BREF status from 14-electrode resting EEG in 31 adult volunteers (23 men, eight women), recorded in two sets with the same system. Participant-disjoint nested cross-validation contained electrode selection and kernel-ridge …
+- **[Edge and Fog Computing for Internet of Things Systems: Contributions and Research Perspectives](https://doi.org/10.3390/computers0004828764)**
+  Luís Nogueira, Jorge Coelho · 2026-12-24
+  > The Internet of Things (IoT) has evolved from deployments mainly concerned with sensing and data collection into interconnected systems in which devices, communication infrastructure, and software services cooperate to support monitoring, automation, and decision-making [...]
 
-### Electronics (6)
+### Electronics (7)
 
-- **[Adversarial Factuality: A Review of Debate, Cross-Examination and Self-Critique Mechanisms for Large Language Models](https://doi.org/10.3390/electronics0004720380)**
-  Lei Yang, Shipei Du, Yungui Chen, et al. · 2026-12-23
-  > Large language models produce fluent but factually unreliable statements, and the mainstream routes to factuality—retrieval augmentation and alignment fine-tuning—presuppose that authoritative external knowledge is obtainable. When that assumption fails, a distinct family applies: adversarial interaction, in which a model cross-examines another’s claims, several agents debate an answer, or a …
-- **[Benchmarking Large Language Models for Concept and Relation Extraction in Ontology Construction on Chinese Domain-Specific Text](https://doi.org/10.3390/electronics0004742372)**
-  Cheng Zhong, Zhen Peng, Yongwei Hu, et al. · 2026-12-23
-  > Domain ontology construction from unstructured text is a core knowledge-engineering task, and large language models (LLMs) offer a practical route to automating concept and relation extraction. Evidence on how reliably LLMs extract hierarchical and semantic relations under different prompting strategies remains limited for resource-poor, rapidly evolving domains. This study presents a …
-- **[Formation, Transformation, and Diffusion of Generative AI Image Memes: Proposing the GRC Conceptual Model](https://doi.org/10.3390/electronics0004733684)**
-  Boeun Park, Hyunseok Lee · 2026-12-23
-  > We examined how variants of a single source photograph elicited responses and were reused in subsequent content. We analyzed the posting times of 1512 comments on two TheQoo posts (P1 and P2) about Season 2 of Culinary Class Wars and examined the context of 432 of these comments. We compared the placements of identical variants across both posts and one Instagram carousel. Of the 110 unique …
-- **[Energy-Efficient 3DDeployment and Obstacle-Avoidance Trajectory Planning for UAV-MEC in Disaster Areas](https://doi.org/10.3390/electronics0004675538)**
-  Yi Chen, Yinsheng Wang, Chunmei Liu, et al. · 2026-12-23
-  > This paper investigates a multi-UAV-assisted mobile edge computing (MEC) system in complex post-disaster environments. In such scenarios, multiple UAVs are deployed as aerial edge servers to execute computational tasks for rescue terminals and trapped devices, navigating through severe physical blockages and strict hazardous zone constraints. The primary objective is to minimize the total system …
-- **[Distillation-Guided Two-Stage Post-Training of Lightweight Vision-Language Models for Industrial Defect Detection](https://doi.org/10.3390/electronics0004741269)**
-  Xiaolong Yang, Zeguang Chen, Siyuan Chang · 2026-12-23
-  > In the field of industrial defect detection, the extreme scarcity of defective samples often confines traditional vision algorithms to unsupervised anomaly detection paradigms, making them inadequate for handling the complex and variable conditions of real-world industrial scenarios. In recent years, large vision-language models (VLMs) have demonstrated remarkable generalization capabilities in …
-- **[Domain Relationship Verification and Phishing Countermeasures under Encrypted DNS and Generative AI: A Comprehensive Review](https://doi.org/10.3390/electronics0004769832)**
-  Toshio Murakami, Yong Jin, Rei Nakagawa, et al. · 2026-12-22
-  > Network path observability is undergoing a major shift: DNS over TLS (DoT), DNS over HTTPS, DNS over QUIC, and TLS Encrypted Client Hello (ECH) restrict the visibility of DNS queries and hostnames, while large language models drive down the cost of generating phishing content and lookalike domains. This review evaluates how these protocols affect the data available for domain-based phishing …
+- **[Federated Learning with Dynamic Neighbor Guidance and Power-Law-Weighted Gradient History Extrapolation Under Non-IID Data](https://doi.org/10.3390/electronics0004613629)**
+  Yifei Li, Fei Gao · 2026-12-24
+  > In federated learning, clients can jointly train a model without sharing their raw data. However, when client data are not independently and identically distributed (Non-IID), local updates from different clients tend to deviate in different directions. The aggregated global model may therefore converge slowly and suffer a loss in accuracy. To address this problem, this paper proposes FedFGALO, a …
+- **[Native AI-Driven Resource Management for 6G Non-Terrestrial Networks: Reinforcement Learning Framework](https://doi.org/10.3390/electronics0004705345)**
+  Anirudh Warrier, Saba Al-Rubaye · 2026-12-24
+  > Sixth-generation (6G) networks are expected to fuse terrestrial (TN) and non-terrestrial networks (NTN) into a single continuum in which unmanned aerial vehicles (UAVs) run split artificial intelligence (AI) inference at the edge. However, in such an aerospace traffic environment, UAV resources should migrate across terrestrial, satellite and on-board hosts while bandwidth and compute can be …
+- **[Data Hiding in IEEE 754 Floating-Point Parameters for Pretrained Model Integrity Verification](https://doi.org/10.3390/electronics0004719227)**
+  Chi-Han Lin, Ran-Zan Wang · 2026-12-24
+  > Pretrained deep learning models are commonly distributed as parameter files, making integrity verification important during storage, transmission, and deployment. This paper presents an IEEE 754 floating-point data hiding scheme for self-contained verification of authenticated model parameters. The proposed group-based method embeds k data bits (1 ≤ k ≤ 22) in z ≥ k single-precision …
+- **[A Three-Tier Outlier Allocation and Protection Framework for Low-Bit Weight Quantization in Large Language Models](https://doi.org/10.3390/electronics0004727532)**
+  Jie Xu, Wonjun Hwang, Tae-Sun Chung · 2026-12-24
+  > As Large Language Model (LLM) parameters grow exponentially, training becomes prohibitively expensive, making Post-Training Quantization (PTQ) essential for industrial model compression. We propose Adaptive Outlier-aware Weight Quantization (AdaOWQ), a sensitivity-aware PTQ framework based on Outlier-aware Weight Quantization (OWQ) that jointly considers second-order Hessian curvature, activation …
+- **[Extraction of Microwave Filter Parameters Using Convolutional Neural Network with Attention Mechanism and Gradient-Based Refinement](https://doi.org/10.3390/electronics0004744297)**
+  Ilya E. Burlakov, Andrey V. Izotov, Alexey M. Serzhantov, et al. · 2026-12-24
+  > We introduce a two-stage method for extracting the parameters of an equivalent model of a high-order microwave filter from complex S-parameters. The coupling matrix elements for a prescribed filter topology, the unloaded quality factor of the resonators, and the phase-shift parameters are extracted jointly. First, for a given topology, a trained neural network estimates the parameters of the …
+- **[Towards Passwordless Authentication: A Practitioner-Grounded, Risk-Tiered Framework for Phased Hybrid Transition](https://doi.org/10.3390/electronics0004664237)**
+  Samuel Tweneboah-Koduah, Shahram Wali, Anthony Tsetse, et al. · 2026-12-24
+  > Passwordless authentication technologies such as passkeys, biometrics, and hardware security keys offer stronger protection against phishing. However, many access-control mechanisms still rely heavily on passwords as the sole authentication method. This study therefore examines whether access-controlled systems should move entirely to passwordless authentication or retain passwords as part of a …
+- **[RustTSS: A Rust-Based Trusted Storage System with Formal Verification for TEEs](https://doi.org/10.3390/electronics0004753669)**
+  Qiang Zhang, Jiajie Li · 2026-12-24
+  > Trusted execution environments (TEEs) use hardware isolation to provide a protected execution space for sensitive data and critical code. To persist, however, sensitive objects must be written to external storage managed by the untrusted rich execution environment (REE), where files can be tampered with, rolled back, or replayed. Several existing systems rely on whole-object snapshots for …
 
-### Applied Sciences (11)
+### Applied Sciences (14)
 
-- **[Generative Artificial Intelligence in Forensic Medicine: Current Applications, Challenges, and Future Directions](https://doi.org/10.3390/app0004754317)**
-  Bartłomiej Bąk, Dawid Bąk, Aleksandra Osińska, et al. · 2026-12-24
-  > The field of forensic medicine has seen an expansion in the amount, variety, and complexity of medical, pathological, imaging, molecular, and medico-legal data. Recent progress in foundation models, including large language models and multimodal generative systems, may create opportunities for contextual information processing, evidence organisation, and expert assistance. This review examines …
-- **[From End-to-End to Hierarchical: A Review of Deep Reinforcement Learning Control Architectures for Autonomous Operation of Heavy Hydraulic Manipulators in Unstructured Environments](https://doi.org/10.3390/app0004731970)**
-  Bin Chen, Mingyu Liu, Bozhen Zhu · 2026-12-24
-  > Heavy hydraulic manipulators—roadheaders, excavators, loaders, rockbreakers, and drilling jumbos—operate in unstructured environments where autonomous operation remains an unsolved engineering challenge, and the rapid rise of deep reinforcement learning (DRL) has made the choice of control architecture a central open question. This review uses searches of Scopus, Web of Science Core Collection, …
-- **[Transformer-Based Feedback Error Learning in the Control System of a Servo Motor](https://doi.org/10.3390/app0004759085)**
-  Shogo Shigematsu, Qingjiu Huang · 2026-12-24
-  > In conventional feedback error learning (FEL), a sigmoid neural network computes the compensation from the reference at each time instant only, so it is difficult to form the compensation quickly and to compensate for dynamics that depend on how the motion changes over time. This paper proposes FEL for servo motors using a Transformer that refers, through attention, to a short recent window of …
-- **[Beyond Adoption: A TPACK-Based Systematic Review of Generative Artificial Intelligence in Higher Education (2019–2026)](https://doi.org/10.3390/app0004718267)**
-  Ángel Puentes-Puente, Antonio Palacios-Rodríguez, Eloísa Marrero-Sera, et al. · 2026-12-24
-  > Generative artificial intelligence (GenAI) has spread rapidly in universities, and a growing body of research uses the Technological Pedagogical Content Knowledge (TPACK) framework to examine how faculty and students integrate it. This systematic review, reported according to PRISMA 2020, synthesizes that evidence. Scopus and Web of Science were searched on 10 December 2026 for journal articles …
-- **[Verify the Explanation, Calibrate the Prediction: Separate Faithfulness and Disclosure Gates for Explaining Gaze-Based Task Inference in Virtual Reality](https://doi.org/10.3390/app0004727735)**
-  Akrivi Krouska, Christos Troussas, Phivos Mylonas, et al. · 2026-12-24
-  > Eye-tracked headsets let extended-reality (XR) systems infer a user’s visual task from eye and head movement, and large language models (LLMs) can explain these inferences fluently but not necessarily faithfully. Faithfulness and correctness need separate gates. A Perceiver classifies 2-s eye–head windows from interpretable features, an Explainer emits typed atomic claims, a Verifier tests each …
-- **[Stress Drop and Corner-Frequency Scaling of the 2009 Harrat Lunayyir Dyke-Induced Earthquake Swarm, Western Saudi Arabia, from Joint Spectral Inversion and Simulation-Based Bayesian Inference](https://doi.org/10.3390/app0004770526)**
-  Ali Abdelfattah, Hassan Alzahrani · 2026-12-24
-  > Stress drop links earthquakes to crustal stress, but its estimation from spectra is limited by the trade-off between corner frequency and attenuation. We address this problem for the swarm generated by the 2009 Harrat Lunayyir dyke intrusion, western Saudi Arabia, whose mainshock reached Mw 5.7. Joint inversion of P- and S-wave displacement spectra is combined with simulation-based Bayesian …
-- **[Machine Learning-Based Charging Duration Prediction and Intelligent Queue Management for Heterogeneous EV Charging Stations](https://doi.org/10.3390/app0004745076)**
-  Abdullah Zargham, Ismet Kandilli, Ayse Tuba Yapici, et al. · 2026-12-23
-  > Reliable charging-duration estimates can support queue management at heterogeneous electric vehicle (EV) charging stations, but their operational value depends on the scheduling policy. This study presents an integrated framework combining pre-service duration prediction, discrete-event scheduling, and driver-facing forecasting. Recurrent and non-recurrent regression models were evaluated using …
-- **[Directional Range Estimation of 3D Spherical Variograms Using a Convolutional Neural Network for Automated Kriging Parameterization](https://doi.org/10.3390/app0004703158)**
-  Yanpeng Wang, Yunsen Wang, Haitao Zhang · 2026-12-22
-  > Ordinary kriging accuracy depends on the variogram model and the search ellipsoid; for porphyry deposits with weak anisotropy, the directional range is the key parameter that characterizes spatial continuity. Conventional workflows rely on manual fitting of directional experimental variograms, which is time-consuming, subjective, and poorly reproducible. This paper presents AutoKriging-CNN, a …
-- **[FedLogLLM: An Empirical Study of Federated LoRA Adaptation of Language Models Across Heterogeneous System Logs](https://doi.org/10.3390/app0004740463)**
-  Aymen M. Al-Hejri, Wad Ghaban, Yusra A. Al-Zahrani · 2026-12-22
-  > Operational logs from Internet of Things (IoT) and distributed systems are heterogeneous and often cannot be centralized. FedLogLLM evaluates federated Low-Rank Adaptation (LoRA) of frozen GPT-2 Medium and Llama-3.2-1B across TON_IoT, HDFS and BGL, using label-excluded inputs, same-backbone controls and non-learned references. In the original ten-round protocol, BGL mean macro-F1 was lower under …
-- **[Geology-Aware Latent-Diffusion Restoration of High-Resolution Core Images via Semantic LoRA Adaptation and Seamless Patch Fusion](https://doi.org/10.3390/app0004736074)**
-  Shifu Yang, Wuyang Yang, Xinjian Wei, et al. · 2026-12-22
-  > Inpainting can reproduce the colour of a drill core yet connect the wrong laminae beneath a label. We tested whether descriptions of visible rock improved reconstruction beyond adaptation of a latent diffusion model. Two geologists screened descriptions generated from occluded photographs. A low-rank adapter learned from clean training photographs was transferred to an inpainting model. On 200 …
-- **[Inertial Sensors-Based Assessment of Human Breathing Pattern: An Updated Systematic Literature Review](https://doi.org/10.3390/app0004716544)**
-  Lucas Carrera-Villar, Julia López-Canay, Alberto Fernández-García, et al. · 2026-12-22
-  > Wearable inertial sensors are increasingly used to characterize, estimate, and classify breathing patterns. This review updates that of Martins et al., which covered studies published up to 4 May 2023. Following the PRISMA 2020 guidelines, Scopus, Web of Science, PubMed, and IEEE Xplore were searched for studies published between 5 May 2023 and 5 September 2026 that used inertial sensors to …
+- **[Evidence-Grounded Generation of LLM Explanations for Affect-Aware Software Requirements Prioritization: A Claim-Level Evaluation](https://doi.org/10.3390/app0004745167)**
+  Abdulaziz Alhubaishy · 2026-12-25
+  > Explanations of software requirements prioritization must report numerical outcomes accurately and stay faithful to the decision evidence. This study evaluates the factual reliability of large language model (LLM) explanations for affect-aware Best–Worst Method (BWM) prioritization. Using an existing dataset of 12 participants and nine user stories, it compares deterministic templates (E0), …
+- **[Comparative Analysis of Deep Learning Models for Subject-Independent Tennis Stroke Recognition from RGB Videos](https://doi.org/10.3390/app0004765902)**
+  Tomasz Krzeszowski, Kamil Gomulka, Pawel Powroznik, et al. · 2026-12-25
+  > Video-based recognition of tennis strokes can support coaching and performance analysis, but distinguishing fine-grained strokes performed by players not seen during training remains challenging. This study compares deep learning architectures for subject-independent recognition of twelve tennis strokes from the 1980 RGB videos of the THETIS dataset. Nine model configurations were evaluated: two …
+- **[A Prototype Architecture for Digital Forensic Readiness in Virtualised 5G Core Networks](https://doi.org/10.3390/app0004647010)**
+  Sheunesu M. Makura, Hein S. Venter · 2026-12-24
+  > Fifth Generation (5G) core networks based on Network Function Virtualisation (NFV) introduce digital forensic challenges arising from their distributed, dynamic, and software-defined architecture. Digital forensic readiness (DFR) can address these challenges by supporting the timely collection, preservation, and analysis of potential digital evidence. This paper presents the design, …
+- **[ToxBot: Development and Preliminary Evaluation of a Locally Deployed, Retrieval-Augmented Generation Chatbot for Decision Support and Training in a Poison Control Center](https://doi.org/10.3390/app0004731129)**
+  Riccardo Maviglia, Alberto Di Ciommo, Ivonne Portaccio, et al. · 2026-12-24
+  > Poison control centers (PCCs) must provide rapid, accurate toxicological advice. General-purpose large language models (LLMs) may be inaccurate and raise data-protection concerns. We describe the development and preliminary evaluation of ToxBot, a chatbot of the PCC of Fondazione Policlinico Universitario “A. Gemelli” IRCCS (Rome, Italy). ToxBot uses the center’s toxicological database (8381 …
+- **[Machine Learning-Based Prediction of Significant Coronary Artery Calcification from Digitized 12-Lead Electrocardiograms](https://doi.org/10.3390/app0004601198)**
+  Mustafa Yalcin, Ufuk Iyigun, Tansu Pınarbasili, et al. · 2026-12-24
+  > Background: Coronary artery calcification (CAC) is an established imaging marker of subclinical coronary atherosclerosis, whereas coronary computed tomography (CT) is limited by cost, availability, and radiation exposure. We evaluated a machine learning framework to identify significant CAC (Agatston score ≥ 100) using quantitative features extracted from routine 12-lead electrocardiograms …
+- **[Explainable Artificial Intelligence for Deep Learning-Based Skin Lesion Classification and Its Alignment with Dermoscopic Diagnostic Reasoning: A Systematic Review](https://doi.org/10.3390/app0004755948)**
+  Büşra Duygu Çelik, Burcu Beksaç, Adem Tekerek, et al. · 2026-12-24
+  > Whether explainable artificial intelligence (XAI) for skin lesion classification reflects dermoscopic reasoning is unclear. We searched PubMed, Scopus, Web of Science, and IEEE Xplore on 14 November 2026 for journal articles (first online 2020–September 2026) applying XAI to deep learning classification of dermoscopic or clinical images; the protocol was registered (10.17605/OSF.IO/X763P) after …
+- **[Communication-Aware Residual Multi-Agent Reinforcement Learning for Multi-Trip Task Assignment and Trajectory Control in UAV Swarm Rescue](https://doi.org/10.3390/app0004773250)**
+  Joon-Soo Eom, Xuan-Toan Dang, Oh-Soon Shin · 2026-12-24
+  > In this paper, we investigate cooperative multi-trip emergency rescue missions in which a swarm of rotary-wing unmanned aerial vehicles (UAVs) delivers medical supplies across a contested battlefield containing hostile no-fly zones (NFZs). Each UAV must maintain a command-and-control (C&amp;C) link either directly with a ground trunk vehicle or via a stationary co-channel relay UAV. Under …
+- **[Schema-Constrained Knowledge Graph Construction with Multi-Stage Quality Control for Domain-Specific Knowledge Extraction](https://doi.org/10.3390/app0004761472)**
+  Yaohua Gong, Ling Zhao, Shiwei Zhu, et al. · 2026-12-23
+  > Large Language Models (LLMs) have shown great potential in knowledge extraction and knowledge graph construction. However, in domain-specific scenarios, LLMs may generate structurally invalid or factually inconsistent knowledge due to the lack of domain constraints. To address these issues, this paper proposes a schema-constrained knowledge graph construction method with multi-stage quality …
+- **[Classification of Physical Education Teachers’ Sports Character and Multiple Intelligences Using Machine Learning Algorithms: An Exploratory Benchmark on Questionnaire-Derived Labels](https://doi.org/10.3390/app0004712105)**
+  Ahmet Düzgünce, Mehmet Ertuğrul Öztürk, Mustafa Servet Kiran · 2026-12-23
+  > This study is an exploratory benchmark of how well machine-learning classifiers recover a known scoring rule that assigns questionnaire-derived profiles to physical education teachers. A voluntary sample of 262 teachers completed the Sports Character Scale and the Multiple Intelligences Scale. Each teacher was labelled with the highest-scoring sub-dimension of each scale, yielding a five-class …
+- **[Worker Residency and Bounded-Pool Capacity in Spring AI Token Streaming](https://doi.org/10.3390/app0004754541)**
+  Andrei Zbarcea, Cătălin Tudose, Alexandru Boicea, et al. · 2026-12-23
+  > Spring AI chat endpoints can hold server resources for seconds while streaming large language model (LLM) tokens; prior comparisons of asynchronous and reactive JavaJava 21 (Eclipse Temurin JDK 21.0.13.1) stacks studied millisecond-scale requests. This study tests the classical bounded-pool capacity relation T/E[S], with pool size T and server-measured mean worker residency E[S], as a reference …
+- **[FEED-NIDS: Feedback-Driven Alert Refinement for ML-Based Network Intrusion Detection Systems](https://doi.org/10.3390/app0004749025)**
+  Seonwoo Lee, Hyeran Jung, Kisung Park, et al. · 2026-12-23
+  > Flow- and metadata-based network intrusion detection systems (NIDS) using machine learning (ML) increasingly monitor encrypted traffic. Security Operations Center (SOC) analysts repeatedly validate recurring alerts, and false positives (FPs) are concentrated among low-confidence alerts. We propose FEED-NIDS, a post-detection layer that leaves the detector unchanged. Quantile gating combines …
+- **[Hybrid Mechanistic–Machine-Learning Approaches to Epidemiological Contagion: A Critical Review](https://doi.org/10.3390/app0004696957)**
+  Kanza Arshad, Amilcar Meneses-Viveros, Amir Hamza Khan · 2026-12-23
+  > Compartmental epidemic models offer concepts that are interpretable in terms of transmission, but their simplest forms assume homogeneous mixing and constant rates, and their projections depend on structural choices and on the data used for calibration. Machine learning (ML) can detect nonlinear relationships in heterogeneous data, yet flexible learners bring their own inductive and training …
+- **[Artificial Intelligence for Cheese Processing and Quality Control and Blockchain for Traceability: A Systematic Review](https://doi.org/10.3390/app0004758748)**
+  Roberta Pino, Manahel Azhar, Zeeshan Ahmad, et al. · 2026-12-23
+  > This systematic review examines applications of artificial intelligence (AI) and blockchain technologies in cheese processing and supply chains, focusing on process control, food safety, authenticity verification, and traceability. A systematic literature search across five electronic databases covered publications from January 2020 to February 2026. Of 400 records identified, 21 primary research …
+- **[Security and Energy Trade-Offs in a Hybrid LSTM–Blockchain Framework for Wireless Sensor Networks](https://doi.org/10.3390/app0004766325)**
+  Abdulla Juwaied · 2026-12-23
+  > Wireless sensor networks often combine clustering, machine learning and security mechanisms, but the energy costs of these components are rarely evaluated together. This study examines a hybrid framework that uses K-means clustering, energy-aware routing, a long short-term memory (LSTM) predictor at the base station and a modeled ledger with proof-of-residual-energy validator selection. An …
 
-### Sensors (10)
+### Sensors (6)
 
-- **[Automated Seizure Detection in Ambulatory EEG Using Machine Learning](https://doi.org/10.3390/s0004282549)**
-  Harshal Hirpara, Anna Serafini, Huan Huynh, et al. · 2026-12-23
-  > Manual review of ambulatory EEG (aEEG) for epilepsy monitoring is time-consuming, challenging due to artifacts, and prone to human error. To address this, we developed a machine learning-based automated seizure detection system. We collected 3140 h of aEEG recordings from 48 patients, including 20 with documented seizures (88 annotated events). Recordings were band-pass filtered, cleaned of …
-- **[AGORA: A ‘Wise Radio’ Framework for Agentic AI Governance and Orchestration of Radio Access, Enabling Spectral Democracy via LLM, MCP, and SDR Convergence](https://doi.org/10.3390/s0004750511)**
-  Florin Popescu, Denis Stanescu · 2026-12-23
-  > As Smart Cities evolve toward the 6G era, the complexity of radio spectrum management demands a shift from manual oversight to autonomous, AI-driven governance. Building on our recently developed AICEBERG architecture, which links Large Language Models (LLMs) with radio hardware via the Model Context Protocol (MCP) for radio compliance, this paper introduces AGORA (Agentic AI Governance and …
-- **[SPARK-IDS: Secure and Privacy-Preserving Transformer-Based Federated Intrusion Detection for IoT Environments](https://doi.org/10.3390/s0004608806)**
-  Kamir Kharoubi, Sarra Cherbal, Rakan Ameen Aldmour, et al. · 2026-12-23
-  > The deployment of transformer-based intrusion detection systems (IDSs) in Internet of Things (IoT) environments presents a fundamental tension between detection capability, resource efficiency, and data privacy. Existing approaches either rely on centralized training that exposes sensitive traffic data or adopt lightweight models that sacrifice representational capacity, leaving the joint …
-- **[Research Progress on Intelligent Controlled-Environment Horticultural Facilities and Key Supporting Technologies for Sustainable Production](https://doi.org/10.3390/s0004662181)**
-  Yafei Wang, Minghao Wen, Tianhua Chen · 2026-12-23
-  > Protected horticulture, the core of controlled environment agriculture (CEA), secures the year-round supply of horticultural products. However, conventional production consumes excessive water, fertilizer and pesticides, wastes energy, depends on operator experience and faces labour shortages, which constrains sustainability. The Internet of Things (IoT), artificial intelligence (AI), crop growth …
-- **[Comparative Study of YOLOv8s-Based Porosity Defect Detection in Radiographic Testing Images](https://doi.org/10.3390/s0004695343)**
-  Shinhyo Kim, Seunghun Lim, Jinkyu Park · 2026-12-23
-  > Radiographic testing (RT) is widely used to detect internal weld defects, but small porosity defects remain difficult to identify accurately because of their small size and low contrast with the surrounding weld region. Previous deep learning studies have primarily focused on network architecture, while the effects of annotation strategy and training conditions on small porosity detection remain …
-- **[Federated and Privacy-Preserving Learning for Healthcare and Sports Analytics: Architectures, Trust Models, Deployment Challenges, and Future Directions](https://doi.org/10.3390/s0004647362)**
-  Abdul Wasay Sardar, Mustaqeem Khan, Jamil Ahmad, et al. · 2026-12-23
-  > Wearable sensing and digital health systems create new opportunities for machine learning in healthcare and sports analytics. However, sensitive health and sports data are scattered across many organizations and devices, and regulations such as HIPAA and GDPR, as well as proprietary agreements, prevent this data from being centralized. Privacy-preserving collaborative learning, including …
-- **[Analysis of Multiple Coupling Mechanisms and Online Bias Compensation for Mode-Matched MEMS Gyroscopes](https://doi.org/10.3390/s0004737873)**
-  Xuewen Liu, Jianzhao Tian, Anlan Ding, et al. · 2026-12-23
-  > Residual coupling errors limit the zero-rate stability of high-performance microelectromechanical system (MEMS) gyroscopes. This paper analyzes quadrature coupling, structural misalignment, electrical feedthrough, and damping coupling in a mode-matched gyroscope operating with dual-loop force-rebalance (FTR) control. A mechanism-guided, three-stage zero-bias compensation framework is established. …
-- **[RETRACTED: Pang et al. A Review of Fault Diagnosis Technology for Rotating Machinery Based on Deep Generative Models. Sensors 2026, 26, 6883](https://doi.org/10.3390/s0004828541)**
-  Guoqiang Pang, Shuyong Liu, Qingchao Yang, et al. · 2026-12-23
-  > The journal retracts the article titled, “A Review of Fault Diagnosis Technology for Rotating Machinery Based on Deep Generative Models” [...]
-- **[Automatic Detection of an IMU-Derived Within-Stance Event in Sprint Running from a Shank-Mounted Sensor: A Deep-Learning Approach](https://doi.org/10.3390/s0004733651)**
-  Antonios Papageorgiou, Themistoklis Tsatalas, Christos Kokkotis, et al. · 2026-12-23
-  > Background: Inertial measurement units (IMUs) can detect ground-contact events in sprinting, but the events within stance, including the braking-to-propulsive (B→P) transition, remain largely unresolved. This study aimed to develop a deep-learning pipeline that identifies initial contact (IC), an IMU-derived within-stance (WS) event (the post-impact trough in shank-axial acceleration), and …
-- **[Deep Learning for Brain Tumour Analysis in Magnetic Resonance Imaging with a Focus on Boundary-Aware Segmentation: A Review](https://doi.org/10.3390/s0004677502)**
-  Mir Farooq Ali, Muhammad Faris, Syed Ibad Hasnain, et al. · 2026-12-23
-  > Accurate delineation of brain tumour boundaries on magnetic resonance imaging (MRI) underpins surgical planning, radiotherapy target definition and response assessment, but manual contouring is slow and varies between experts. This review examines deep learning (DL) methods for brain tumour analysis in MRI, with particular attention to how boundary information is modelled. We first summarise the …
+- **[Hyperspectral Estimation of Metal Concentrations in Deep-Sea Polymetallic Nodules: An Exploratory Study with EPMA-Based Geochemical Interpretation](https://doi.org/10.3390/s0004686426)**
+  Shijuan Yan, Dalong Liu, Dewen Du, et al. · 2026-12-24
+  > Deep-sea polymetallic nodules constitute a critical strategic resource, and rapid, non-destructive grade assessment is essential for their evaluation. Here we developed estimation methods for the Fe, Mn, Co, Ni and Cu contents using laboratory hyperspectral reflectance spectra (400–2500 nm) of five polymetallic nodule sample profiles (50 paired measurements) from the Clarion–Clipperton Zone …
+- **[Noise-Robust Ultrasonic Guided Wave-Based Damage Detection in Cemented Carbide Plates Using a Causal-Aware Graph Convolutional Network](https://doi.org/10.3390/s0004753563)**
+  Wei Chen, Deguang Wu, Longhao Zheng, et al. · 2026-12-24
+  > Cemented carbide exhibits a heterogeneous multiphase microstructure and high ultrasonic absorption, leading to severe signal attenuation and weak damage responses susceptible to structural noise and measurement noise. Conventional neural networks may learn spurious correlations between noise and damage prediction that degrade damage detection and localization. We propose a noise-robust ultrasonic …
+- **[Sub-0.3 M Parameters for Real-Time Colonoscopic Polyp Segmentation: A Bottom-Up Ultra-Lightweight Architecture for Resource-Limited Clinical Settings](https://doi.org/10.3390/s0004743488)**
+  Weihao Gao, Zhuo Deng, Zheng Gong, et al. · 2026-12-24
+  > Real-time polyp segmentation is essential for early colorectal cancer detection, yet current deep learning models require GPU acceleration, limiting deployment in resource-limited settings. We introduce UltraSeg, a family of bottom-up CPU-native segmentation models operating under 0.3 M parameters, establishing a strong and reproducible baseline for extreme-compression polyp segmentation. The …
+- **[Hardware and Protocol Bottlenecks in NFC Transmission of Post-Quantum Cryptographic Payloads](https://doi.org/10.3390/s0004745830)**
+  Piotr Sus, Filip Krużel, Paweł Jarosz · 2026-12-24
+  > Post-quantum signatures and keys increase the volume of data exchanged by contactless payment cards. We measured ISO/IEC 14443-4 transport at 106–848 kbit/s using synthetic byte strings matching post-quantum object and certificate-chain sizes. The benchmark excludes cryptographic computation and payment processing. At 106 kbit/s, replacing the ACR122U with the ACR1552U cut the median time to …
+- **[Two-Dimensional Layered Structure: Boosting the Sensitivity of a Pressure-Sensitive Paint for Cryogenic Applications](https://doi.org/10.3390/s0004776410)**
+  Peng Qiao, Jia Meng, Lejie Yang, et al. · 2026-12-24
+  > Pressure-sensitive paint (PSP) shows a substantial loss of pressure sensitivity at cryogenic temperatures, which limits its use for quantitative surface pressure measurements. This study investigates whether a spray-induced two-dimensional layered structure can improve the cryogenic response of PtTFPP/PTMSP PSP without changing the formulation. The layered coating was prepared using …
+- **[ORSA-Manip: Robust Vision–Language Manipulation with Object-Registered Semantic Anchors](https://doi.org/10.3390/s0004742242)**
+  Pengfei Chen, Jinguo Huang, Shiqi Li · 2026-12-23
+  > Robotic manipulation in dynamic, semi-structured environments requires accurate language and visual interpretation, reliable geometric execution, and the ability to learn from previous interactions. Existing vision–language model (VLM)-based methods often lack inspectable stage-wise representations, rely on appearance-based keypoint tracking, which can drift when objects move, and either ignore …
