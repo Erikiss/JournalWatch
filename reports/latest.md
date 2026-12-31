@@ -1,83 +1,92 @@
-# JournalWatch – AI- & Computing-Report 2026-12-30
+# JournalWatch – AI- & Computing-Report 2026-12-31
 
-Neue AI-/Computing-Publikationen seit 2026-12-28: **21**
+Neue AI-/Computing-Publikationen seit 2026-12-29: **22**
 
 ## MDPI (mdpi.com)
 
-### Algorithms (2)
+### AI (1)
 
-- **[Learning-Assisted Trust-Aware Collaborative Edge Optimization for Reliable Remote Patient Monitoring in Healthcare IoT](https://doi.org/10.3390/a0004693493)**
-  Ibukunoluwa Efunwoye, Mandar Gogate, Muhammad Ismail Mohmand, et al. · 2026-12-29
-  > Reliable, low-latency and energy-efficient remote patient monitoring (RPM) with the Internet of Medical Things (IoMT) must support high-rate physiological waveforms. Collaborative mobile edge computing (MEC) in clinical settings faces two challenges: (i) resource competition among bursty multi-modal waveforms and (ii) unreliable data caused by motion artifacts, sensor disconnections and malicious …
-- **[Direct Pitch Conditioning in Temporal Attention for Kazakh Male Speaker Identification in Noise: A Controlled Pilot Evaluation](https://doi.org/10.3390/a0004771758)**
-  Nurbapa Mekebayev, Zagira Kobeyeva, Assemgul Tynykulova, et al. · 2026-12-29
-  > We examine whether direct fundamental-frequency (F0) conditioning of the temporal attention score adds useful information beyond F0 already supplied to a recurrent encoder. This pilot uses 750 utterances from ten enrolled Kazakh male speakers. The original fixed-split comparison (110 test utterances) showed a mean MUSAN accuracy difference of +0.74 percentage points (pp) for pitch-conditioned …
+- **[Purity Is Not Enrichment: A Documented Failure of Purity-Weighted Pseudo-Labeling with Directional Sources and an Audit to Detect It](https://doi.org/10.3390/ai0004652012)**
+  Jesús Gil Ruiz, Carlos Adrián Tena Moreno, Lorena Nieves Seoane · 2026-12-30
+  > Weighting programmatic pseudo-labels by each source’s validated purity is a simple safeguard against unreliable sources. We document how it fails with directional sources—criteria that can assert only one class—and give an audit whose first two steps can be run before training. On 3028 stars of NGC 2264 with 16 catalog-derived labeling functions, evaluated with object-grouped cross-validation and …
 
-### Computers (3)
+### Big Data and Cognitive Computing (1)
 
-- **[Editorial: Educational Computing and Learning Technologies](https://doi.org/10.3390/computers0004844090)**
-  Stamatios Papadakis · 2026-12-30
-  > This editorial introduces a new section of Computers, “Educational Computing and Learning Technologies” [...]
-- **[The Implementation of Open Educational Practices: African American Students’ Learning Experiences and Outcomes in Computer Game Programming](https://doi.org/10.3390/computers0004683084)**
-  Yu-Tung Kuo, Yu-Chun Kuo, David Whittinghill · 2026-12-30
-  > The movement of open education has led to an increased interest of educators in the use of open educational resources (OER) and novel approaches associated with OER, such as Open Educational Practices (OEP), in higher education. Open Educational Practices (OEP), as an approach to teaching and learning with OER, has the potential to enhance student learning in various disciplines. This study aimed …
-- **[Update Lag Across the Copies of a Shared Dependency: An Empirical Study of Time Zone Data in Packages, Runtimes, Databases, and Images](https://doi.org/10.3390/computers0004781865)**
-  Serhat Har, İsmail Bütün, Imad Mahgoub · 2026-12-29
-  > Operating system packages, language runtimes, databases, and container images carry copies of the time zone database, a shared dependency whose rule changes take effect at known instants. We followed 41 rule changes released over ten years through 21 components and dated, in every maintained release line, the first release whose source records each change (source-defined availability). The …
+- **[MD-GNN: Multidimensional Packet-Level Correlation Graphs for Encrypted Traffic Classification](https://doi.org/10.3390/bdcc0004737539)**
+  Jiao Yang, Zhe Wu, Rongbao Xu, et al. · 2026-12-30
+  > End-to-end encryption protects communication privacy but presents substantial challenges for network management and security monitoring. Existing encrypted traffic classification methods rely heavily on flow-level statistics, limiting their ability to capture fine-grained packet-level relationships, such as temporal dependencies, directional interactions, and packet-length correlations. To …
 
-### Electronics (10)
+### Algorithms (3)
 
-- **[A Digital Twin-Based Decision Intelligence Framework for Autonomous Network Slice Orchestration in 6G Networks](https://doi.org/10.3390/electronics0004780259)**
-  Abdulrahman K. Alnaim, Ahmed M. Alwakeel · 2026-12-30
-  > Network slice orchestration in 6G networks must divide radio, surface and edge computing resources among services whose agreements are decided by events far shorter than the orchestration epoch. Digital twins are used to train or approve learned policies, but an epoch-level twin cannot represent the bursts, delayed link adaptation and retransmissions that decide latency-critical outcomes. We …
-- **[In-Network Task-Aware Tile Admission for Satellite Image Delivery](https://doi.org/10.3390/electronics0004768314)**
-  Guangcheng Qin, Zhiyuan Ren, Yuehan Li, et al. · 2026-12-30
-  > An intermediate satellite relay faces two distinct decisions under time-varying downlink capacity: estimating which arriving image tiles carry task-relevant evidence, and spending scarce buffer and service capacity across competing packets. We decouple these two functions through a compact 5096-byte binary neural network (BNN) semantic scoring primitive paired with pluggable execution backends. …
-- **[Enhancing Large Language Models for Power Systems via Agent-Driven Knowledge Fusion](https://doi.org/10.3390/electronics0004735816)**
-  Honglei Yao, Ziyuan Liu, Xin Liu, et al. · 2026-12-30
-  > With the rapid advancement of large language models (LLMs) in general natural language processing tasks, their potential for application in specialized domains has attracted increasing attention. However, in complex power system scenarios such as system operation, dispatching command, and equipment maintenance, power-domain knowledge is characterized by strong professionalism, complex structure, …
-- **[MCFO-Based Evolutionary Prompt Optimization for Large Language Models in Nuclear Energy Tweet Sentiment Analysis](https://doi.org/10.3390/electronics0004567685)**
-  Gang Zhang, Zhenfeng Zhang, Peiyang Wei, et al. · 2026-12-29
-  > Nuclear energy tweet sentiment analysis provides an important means of understanding public attitudes toward nuclear energy, yet the performance of large language models (LLMs) on this task remains sensitive to prompt design. To address this challenge, this study proposes a Mutation-Enhanced Caterpillar Fungus Optimizer (MCFO), which incorporates bounded differential mutation into the search and …
-- **[Performance Analysis of Edge TPU Accelerators for Federated Edge Learning on Constrained Devices](https://doi.org/10.3390/electronics0004750479)**
-  Aye Min Khant, Kamolchanok Saengtong, Maneenate Puongmanee, et al. · 2026-12-29
-  > Federated learning (FL) enables collaborative model training without sharing raw data, yet deploying it on resource-constrained edge devices remains challenging due to their limited computational and energy resources. Low-cost hardware accelerators such as Google’s Edge TPU are now commercially available for edge devices; however, they are designed for inference, and their benefit for on-device …
-- **[On the Analysis of Aging Effects in Deep Learning-Based Radio Frequency Fingerprinting](https://doi.org/10.3390/electronics0004665617)**
-  Harun Senol Demiroglu, Maaz Ali Awan, Mehmet Karakaya, et al. · 2026-12-29
-  > Radio Frequency Fingerprinting (RFF) has emerged as a promising physical-layer security (PLS) technique for device classification. However, the impact of long-term hardware variations, particularly crystal oscillator aging, on the robustness of Deep Learning (DL)-based RFF systems remains largely unexplored. This work investigates the sensitivity of DL-based RFF to aging-induced Carrier Frequency …
-- **[Spatial-Topology-Aware Millimeter-Wave Beam Prediction in Heterogeneous Networks](https://doi.org/10.3390/electronics0004744691)**
-  Peiyuan Gao, Guiju Zhong, Qi Liu, et al. · 2026-12-29
-  > Existing sub-6 GHz-assisted beam-training schemes effectively reduce millimeter-wave (mmWave) training overhead but are typically limited to co-located scenarios, neglecting heterogeneous networks (HetNets) with non-co-located antenna arrays. In this study, we propose a cooperative mmWave beam prediction scheme that leverages multiple geographically distributed sub-6 GHz base stations (BSs) in …
-- **[Ar-PlantVQA: An Arabic Mixture of Vision Experts Framework and Benchmark for Crop Disease Diagnosis](https://doi.org/10.3390/electronics0004708724)**
-  Albatul Mujib Alyami, Maha Jarallah Althobaiti · 2026-12-29
-  > Crop diseases threaten global food security. Although Artificial Intelligence (AI) enables automated detection, most approaches use image classification. Plant disease Visual Question Answering (VQA) resources remain primarily English-language, limiting accessibility for Arabic-speaking agricultural communities, and typically rely on a single vision encoder. We therefore propose a …
-- **[Closed-Loop Global–Local Path Planning for Mobile Robots with Improved A* and Safety-Constrained Spatiotemporal Reinforcement Learning](https://doi.org/10.3390/electronics0004747835)**
-  Hai-Jun Wen, Yu-Fei Tian, Xin Li, et al. · 2026-12-29
-  > Mobile robots in factories and warehouses require efficient global paths, safe local obstacle avoidance, and feasible controls. This study presents a closed-loop global–local planning framework. The improved A* planner combines adaptive heuristics, hierarchical 16-neighbor activation, deferred recovery, and collision-checked post-processing to generate trackable references. Local execution …
-- **[FedDKP: Dual-Path Knowledge Decoupling with Prototype Calibration for Personalized Federated Learning](https://doi.org/10.3390/electronics0004749374)**
-  Zhoulu Guo, Xin Zhang, Mingtao Liu, et al. · 2026-12-29
-  > Personalized Federated Learning (PFL) enables clients to learn personalized models suited to their local data distributions, but data heterogeneity remains a major challenge. Existing parameter-decoupling methods often learn shared and personalized representations with a single feature extractor. In addition, many aggregation methods rely mainly on sample sizes, which do not reflect client label …
+- **[Multi-Objective Pocket-Park Project Portfolio Optimization with State-Dependent Marginal Evaluation and Feasible Exchange](https://doi.org/10.3390/a0004744994)**
+  Yutian Wang, Haowei Pan, Zitang Hong, et al. · 2026-12-30
+  > Selecting pocket-park projects under limited land and budgets requires balancing service coverage, community improvement, and green-space connectivity. Shared-parcel conflicts restrict joint selection, while overlapping benefits make project contributions depend on the selected portfolio. We formulate a three-objective project portfolio optimization model that maximizes additional service …
+- **[Physics-Informed Machine Learning, Multi-Objective Bayesian Optimization, and Life Cycle Assessment for a Coastal Green Hydrogen System](https://doi.org/10.3390/a0004785264)**
+  Raed Al-Rbaihat · 2026-12-30
+  > Green hydrogen from solar–wind plants can decarbonize hard-to-abate sectors; nonetheless, design still relies on repeated transient simulation. No framework forecasts hourly output within electrolyzer and storage limits and sizes the plant for cost, reliability, and life-cycle carbon. This study develops such a framework for a coastal 1 MW photovoltaic–wind plant with an alkaline electrolyzer and …
+- **[A Memetic Particle Swarm Algorithm with Variable Neighbourhood Descent for Large-Scale Consensus Halving](https://doi.org/10.3390/a0004680679)**
+  Pengfei Xu, Yinjie Jia, Fan Zhang · 2026-12-30
+  > Consensus halving asks for a partition of a divisible resource, modelled as the interval [0,1], into two bundles that every one of d agents values equally, using at most d cuts. It is a canonical model of proportionally fair resource splitting, yet it is computationally intractable—the approximate version is PPA-complete (a class of total search problems whose solutions are guaranteed by a parity …
 
-### Applied Sciences (3)
+### Computers (1)
 
-- **[Deep Learning-Based Recognition of Traditional Saudi Arabian Foods: A New Dataset and Comparative Evaluation of CNN and Transformer Models](https://doi.org/10.3390/app0004659329)**
-  Saeed S. Alahmari, Alyaa Al Salem, Sarah Al-Hamamah, et al. · 2026-12-29
-  > The use of deep learning for food recognition has attracted significant attention due to its applications in dietary monitoring, automated food logging, and nutrition analysis. While deep learning has demonstrated impressive results across various cuisines, some cuisines, including Saudi Arabian cuisine, have not been thoroughly explored. This paper examines the effectiveness of deep learning …
-- **[Evaluating the Reliability of Multimodal Machine Learning for Air Quality Index Classification Under Distribution Shift](https://doi.org/10.3390/app0004752066)**
-  Nurullah Ozturk · 2026-12-29
-  > Reliable multimodal classification requires evaluation protocols that control target leakage and acquisition dependence. This study investigates whether outdoor images provide additional predictive information beyond pollutant measurements for six-class Air Quality Index (AQI) classification under distribution shift. The dataset comprises 12,240 images, six pollutant variables, and 115 …
-- **[Ontology-Based Context-Aware Multi-Agent Disaster Management with MARL for Smart Shopping Malls](https://doi.org/10.3390/app0004655360)**
-  Taimoor Hassan, Hafiz Mahfooz Ul Haque, Muhammad Nadeem Ali, et al. · 2026-12-29
-  > Disaster management in smart environments requires timely interpretation of heterogeneous contextual information and reliable decision-making under dynamically changing conditions. Conventional disaster management approaches often depend on centralized processing and isolated sensor observations, which may limit their ability to support context-aware and adaptive responses in complex …
+- **[Low-Bit Activation Compression for Pipeline-Parallel LLM Training over Bandwidth-Constrained Cross-Datacenter Links](https://doi.org/10.3390/computers0004755064)**
+  Igor Polyakov, Alexey Dukhanov · 2026-12-30
+  > Pipeline-parallel large language model (LLM) training across datacenters is limited by inter-site bandwidth. We study lossy block-scaled quantization of the activations and activation gradients that cross the wide-area link, with FP8, INT8 and NVFP4 codecs implemented in Megatron-LM. Training quality is measured in one setting, a 603 M-parameter model with a two-stage pipeline trained for 30,000 …
+
+### Electronics (4)
+
+- **[Mobility- and Link-Visibility-Aware Collaborative Resource Optimization in Hierarchical Aerial Edge Computing](https://doi.org/10.3390/electronics0004704131)**
+  Ziyi Wang, Xin Cui · 2026-12-30
+  > To address multilayer resource coupling, dynamic network topology, and time-varying communication links in hierarchical aerial mobile edge computing systems for post-disaster rescue, a three-tier heterogeneous architecture comprising a high-altitude platform (HAP), unmanned aerial vehicles (UAVs), and rescue vehicles is investigated, and a three-stage hybrid mobility- and …
+- **[Capacity-Preserving Placement and Routing of Large Language Model Inference Pipelines Across GPU Sites](https://doi.org/10.3390/electronics0004789622)**
+  Haochen Lv, Danyang Zheng · 2026-12-30
+  > When a large language model is partitioned across GPU sites, balancing the compute load can force intermediate activations through a low-bandwidth link. Avoiding the busiest link at the reference workload can also reduce the estimated sustainable request rate. Among deployments whose GPUs support the reference workload, we choose layer cuts, GPUs, and routes to maximize estimated sustainable …
+- **[Fine-Grained IoT Network Intrusion Detection Beyond Labeled Attack Traffic](https://doi.org/10.3390/electronics0004726835)**
+  Yinfeng Jiang, Haiyan Zhang, Yu Sun · 2026-12-30
+  > Evolving attacks pose new challenges for network intrusion detection in the Internet of Things (IoT). When attack behaviors change, labeled samples may not be readily available, yet detection and analysis must continue. We propose an evidence-driven intrusion detection framework that combines a small model with a large language model (LLM) to identify known attack methods at a fine-grained level …
+- **[ClusTopoRCA: Temporal Density Clustering and Topology-Aware Causal Scoring for Microservice Root Cause Analysis with Constrained LLM-Based Semantic Synthesis](https://doi.org/10.3390/electronics0004774332)**
+  Dianlin Wang, Tun Li, Shangwen Wang, et al. · 2026-12-30
+  > In microservice systems, a local failure propagates along service dependencies and leaves observable evidence in multimodal telemetry (metrics, logs, and traces). Root Cause Analysis (RCA) of such failures is critical to preserving service availability and reducing mitigation time by identifying the originating component, start time, and failure reason from this telemetry. Existing RCA methods …
+
+### Applied Sciences (9)
+
+- **[Maintenance Policy Selection for Compressed Air Systems: An Economic Decision Support Model Integrating Reliability Analysis and Downtime Costs in the Industry 4.0 Context](https://doi.org/10.3390/app0004751359)**
+  Birkan Isik, Miroslav Žilka · 2026-12-30
+  > Compressed air systems are critical auxiliary assets whose stoppage can halt most of a plant’s production, yet their maintenance policies are usually chosen from experience rather than economic evidence. This study proposes an asset-level decision support model linking a compressor’s technical data and reliability to the economic consequences of its failure and the payback of advanced …
+- **[Function-Oriented Selection of Hard-Turning Parameters for 100Cr6 Bearing Steel Using Literature-Informed Surface Topography Criteria and Machine Learning](https://doi.org/10.3390/app0004771874)**
+  Janusz Musiał, Izabela Rojek, Marek Andryszczyk, et al. · 2026-12-30
+  > This study proposes a function-oriented framework for selecting hard-turning parameters of 100Cr6 bearing steel by integrating experimental surface topography measurements, literature-informed geometrical criteria, Pareto analysis, and machine learning (ML). A 33 full factorial experiment comprising 27 machining conditions and 81 specimens was conducted to investigate the effects of cutting …
+- **[A Physics-Guided Grouped Convolutional Neural Network for Ultra-Deep Wellbore Instability Assessment: A Synthetic-Benchmark Proof of Concept](https://doi.org/10.3390/app0004791784)**
+  Chao Yang, Jinsheng Sun, Kaihe Lv, et al. · 2026-12-30
+  > Wellbore instability is a major challenge in ultra-deep drilling because borehole stability is jointly controlled by in-situ stress, pore pressure, rock strength, drilling-fluid properties and well trajectory. This study develops a physics-guided grouped convolutional neural network (G-CNN) that organises input variables into five physically defined groups (stress, rock strength, formation fluid, …
+- **[GSI-Net: Grid- and Scale-Invariant Neural Networks for Fluid Flows](https://doi.org/10.3390/app0004666347)**
+  Hakancan Ozturk, Claire E. Heaney, Aniket C. Joshi, et al. · 2026-12-30
+  > Computational fluid dynamics (CFD) provides high-fidelity predictions of complex fluid flows but is computationally expensive, limiting its application to multi-query problems. Surrogates and reduced-order models (ROMs) are much less expensive but struggle to generalise to new problems. This study presents Grid- and Scale-Invariant Neural Networks (GSI-Net), a deep learning ROM framework for …
+- **[A Hybrid Artificial Intelligence Approach to Academic Status Classification and Academic-Period Profile Segmentation in Higher Education](https://doi.org/10.3390/app0004763169)**
+  René Rodríguez Zamora, Álvaro Peraza Garzón, Mónica Avelina Gutiérrez Haros, et al. · 2026-12-30
+  > Institutional academic status provides an administrative indicator, but records belonging to the same category may exhibit different academic characteristics. This study examined these differences using 15,030 academic-period records from 3341 students at a public higher education institution in Mexico between 2018 and 2023. J48 and Random Forest achieved identical accuracy (99.97%) and Cohen’s …
+- **[FPGAs in Cybersecurity for Medical, Industrial and Cyber–Physical Networks: A Systematized Review and Evidence Map](https://doi.org/10.3390/app0004744822)**
+  Niccolò Barbieri, Mattia Ricchi, Fabrizio Alfonsi, et al. · 2026-12-30
+  > Field-programmable gate arrays (FPGAs) have a dual role in cybersecurity: they accelerate security functions such as intrusion detection, cryptography and secure inference, while also introducing platform-specific attack surfaces. Both roles are increasingly relevant to healthcare and the Internet of Medical Things (IoMT), where networked hardware supports safety-critical functions. This …
+- **[Failure-Oriented Adversarial Reinforcement Learning for Testing and Hardening Autonomous Driving Policies](https://doi.org/10.3390/app0004753230)**
+  Peiyi Ding, Lu Hou, Yao Chen, et al. · 2026-12-30
+  > We study how two adversary reward designs expose different failures in a continuous-control driving policy at an unsignalized intersection. One rewards collisions recorded on the tested vehicle. The other rewards road departure by that vehicle while penalizing direct contact with it. Against the same nominal policy, the collision-focused opponent elicited more collisions, whereas the …
+- **[RETRACTED: Thakre et al. A Hybrid Deep Learning Approach for Improved Detection and Prediction of Brain Stroke. Appl. Sci. 2025, 15, 4639](https://doi.org/10.3390/app0004833564)**
+  Gayatri Thakre, Rohini Raut, Chetan Puri, et al. · 2026-12-30
+  > The journal retracts the article “A Hybrid Deep Learning Approach for Improved Detection and Prediction of Brain Stroke” [...]
+- **[Category-Aware Structural Inspection of LLM-Based Agents via Agent-Conditioned Scenarios and Trace-Grounded Evaluation](https://doi.org/10.3390/app0004760137)**
+  Yeonsu Jeong, Taehyun Han, Yumin Seo, et al. · 2026-12-30
+  > Agentic AI systems introduce security challenges because their execution paths emerge dynamically through large language model (LLM) reasoning, tool selection, and external interactions. Vulnerabilities arise not only from faulty functions but from how an agent composes tools, observations, and policy decisions. This challenges conventional detection methods that start from a known target …
 
 ### Sensors (3)
 
-- **[Machine Learning in Agriculture: The Third Review (2021–2025)](https://doi.org/10.3390/s0004783042)**
-  Lefteris Benos, Claus Grøn Sørensen, Remigio Berruto, et al. · 2026-12-30
-  > As the third installment of an established review series, this study systematically synthesizes ML developments in agriculture during 2021–2025 using a holistic, cross-sectoral approach. It covers four major management domains: Crop (CM), Water (WM), Soil (SM), and Livestock Management (LM). In total, 2146 peer-reviewed journal articles were identified, screened, and analyzed. CM dominated the …
-- **[A Knee Joint Self-Sensing Energy Harvester for Motion Recognition](https://doi.org/10.3390/s0004741921)**
-  Zhen Liu, Dongmei Wu, Moyue Cong, et al. · 2026-12-29
-  > Most of the existing wearable health-monitoring devices rely on batteries and require frequent recharging. The lower limb movement of the human body contains rich mechanical energy and motion state information. This study presents a knee wearable device that integrates electromagnetic energy harvesting with triboelectric motion sensing. During knee motion, a ratchet transmission drives a …
-- **[Wavelet-Based Deep Learning for Walking-Speed Estimation Using Footstep-Induced Floor Vibrations](https://doi.org/10.3390/s0004714729)**
-  Joshua Mehlman, Zhuwei Qin, Tao He, et al. · 2026-12-29
-  > A wavelet-based deep learning framework is proposed for estimating walking speed from footstep-induced floor vibrations recorded by accelerometers. A network of accelerometers embedded in a smart building is used to capture multi-channel vibration responses induced by human walking. To facilitate feature extraction, the measured time-series signals are transformed into time–frequency …
+- **[A Multi-Sensor Unsupervised Domain Adaptive Fault Diagnosis Method for Train Transmission Systems Based on a Geometric–Numerical Dual-Relationship Graph Network](https://doi.org/10.3390/s0004782581)**
+  Yuanyuan Chen, Jianhai Yue, Zhiming Liu, et al. · 2026-12-30
+  > To ensure the safety and reliability of train operations, intelligent fault diagnosis of the transmission system is of great importance. However, existing methods still have two limitations: (1) Most methods focus only on individual components or the fusion of sensor signals, without explicitly considering mechanical connections. (2) Changes in speed and load can cause distribution shifts, and …
+- **[Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator](https://doi.org/10.3390/s0004742176)**
+  Dohyeon Kim, Seungyong Han, Yeongtae Jung · 2026-12-30
+  > Accurate end-effector trajectory tracking on quadruped manipulators is challenging because actuator, foot–ground contact, and geometric uncertainties propagate through the leg–arm kinematic chain. Joint encoders cannot fully observe the effects of backlash, dimensional inaccuracies, or structural deformation on end-effector motion. A residual reinforcement learning framework with end-effector …
+- **[ETDB-LLM: Event-Aware Traffic Forecasting via a Dual-Branch Large Language Model](https://doi.org/10.3390/s0004734306)**
+  Jingwen Huang, Jiajing Wu, Xiang Liu, et al. · 2026-12-30
+  > Accurate traffic forecasting is essential for intelligent transportation systems (ITS). However, unexpected events, such as traffic accidents and road construction, disrupt regular traffic patterns and pose challenges to forecasting. Conventional data-driven methods struggle to capture such abrupt changes, as the impacts of emerging events may not yet be manifested in historical numerical traffic …
